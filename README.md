@@ -163,7 +163,7 @@ connections are retried before giving up.
 ```
 
 The report goes to the job summary. Outputs: `ok`, `problems`, `revenue-at-risk`, `report-markdown`,
-`report-json`. A full scheduled workflow is in [`examples/meterproof-workflow.yml`](examples/meterproof-workflow.yml).
+`report-json`. A full scheduled workflow is in [examples/meterproof-workflow.yml](examples/meterproof-workflow.yml).
 
 ## Demo data in Stripe test mode and Postgres
 
@@ -171,6 +171,13 @@ The report goes to the job summary. Outputs: `ok`, `problems`, `revenue-at-risk`
 creates the demo meter, price, customers and subscriptions in a Stripe **test-mode** account and sends
 the demo's meter events, planted mistakes included, so you can run `meterproof check` against real
 Stripe responses.
+
+## Help from the people who build it
+
+The CLI and GitHub Action are free and MIT-licensed. The [founding pilot](https://meterproof.vibefrontier.com/#pricing)
+($149/month) adds config review by email with a reply within one business day, help reading your findings (real miss
+or timing) and your blocking bugs fixed first. Cancel any time; first month refunded if you ask within 30
+days. Site, sample report and AI-agent setup: [meterproof.vibefrontier.com](https://meterproof.vibefrontier.com/).
 
 ## License
 
